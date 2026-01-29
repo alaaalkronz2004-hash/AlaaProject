@@ -1,0 +1,290 @@
+body{
+   
+    color: black;
+    font-size:100%;
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.5;
+    text-align: left;  
+    width: 80%;
+    margin: 10px auto;
+}
+body{
+    font-family: inherit;
+}
+/*---------------------Logo----------------------------*/
+.main { background: url("../imges/young-girl-talking-therapist-full-shot.jpg");
+    height: 600px; background-size: cover;  color: white;
+    box-sizing: border-box;  padding: 140px; text-align: center;
+
+}
+
+.main h1{
+    font-size: 70px; padding: 10px; margin: 10px 0;
+}
+.main h1 span{
+ color:#76410b;
+}
+.main p{
+    font-size: 15px;  margin: 10px 0;
+}
+/*---------------------mainheader----------------------------*/
+a{
+    text-decoration: none;
+} 
+a:link ,a:visited{
+   color:  #9c550f ;
+}
+a:hover ,a:active{
+   color: #9c550f ;
+}
+
+.mainheader nav{
+    background-color:#552e08 ;
+    height: 60px;
+    border-radius: 10px; -moz-border-radius:10px;
+    -webkit-border-radius:10px ;
+    box-shadow: 0px 0px 8px white;
+}
+
+.mainheader nav ul li{
+    display: inline;
+}
+.mainheader nav ul{
+    text-align: center;
+    list-style: none;
+    margin: 0px auto;
+}
+
+.mainheader a:link, .mainheader a:visited {
+    color: white;
+    padding: 20px 60px;
+    display: inline-block;
+    height: 20px;
+}
+
+.mainheader a:hover, .mainheader a:active {
+   background-color: #f6c08b;
+   text-shadow: none;
+}
+/*--------------------main content-----------------------------*/
+.top_content header h1,h2{
+    color:#552e08;
+}
+
+.maincontent{
+    width: 65%;
+    float: left;
+}
+.top_content{
+    background-color:  whitesmoke;
+    padding: 3%;
+    margin-top: 3%;
+    border-radius: 10px; -moz-border-radius:10px;
+    -webkit-border-radius:10px ;
+
+}
+.post_content{
+    display: block;
+}
+.post-img{
+    width: 100%;
+}
+figure{
+    margin: 20px 0;
+    font-size: 90%;
+    color: #999;
+}
+.maincontent h1{
+    color:#552e08 ;
+}
+/*-------------------theSiderBar------------------------------*/
+.theSider{
+    width: 25%;
+    float: left;
+     background-color: whitesmoke;
+    padding: 3%;
+    margin-top:2%;
+    margin-left:3% ;
+    border-radius: 10px; -moz-border-radius:10px;
+    -webkit-border-radius:10px ;
+
+}
+.theSider h3{
+    color: #552e08;
+}
+.clear{
+    clear: both;
+}
+/*------------------footer-------------------------------*/
+.footer{
+    background-color:#552e08  ;
+    height: 60px;
+    border-radius: 10px; -moz-border-radius:10px;
+    -webkit-border-radius:10px ;
+    box-shadow: 0px 0px 8px white;
+    color: white;
+    text-align: center;
+    padding: 20px ;
+    margin-top: 2%;
+}
+/*--------------------services-----------------------------*/
+.services .h1{
+    text-align: center;
+    font-size: 40px;
+    color: #552e08;
+}
+.services .p{
+    text-align: center; 
+    color: #717171; 
+    font-size: 90%;
+    margin-top: -25px;
+}
+.item-card{
+    float: left;
+    width: 45%;  
+    padding: 10px;
+    margin: 10px 0px;
+    background-color: whitesmoke; 
+    border-radius: 30px; -moz-border-radius:30px;
+    -webkit-border-radius:30px ;
+    
+}
+.card-img{
+    width: 100px;
+    height: 100px;
+    border-radius: 90px;
+    margin: auto;
+    background-color: #f6c08b;
+    margin-top: 30px;
+}
+
+.card-img img{
+    width: 100%;
+    height: 100%;
+    border-radius: 90px;
+    margin: auto;
+}
+
+
+.c2{   /* هنا عشان اعمل حدود خارجية من جهة اليمين للعنصر 2*/
+    margin-left:75px;
+}
+
+.card-h2{
+    text-align: center; 
+}
+.card_p{
+    text-align: center; 
+}
+.item-card:hover {
+   background-color: #f8dfc9;
+}
+
+
+/*--------------------------  CSS mobile--------------------------*/ /*هنا اكثر شي لعبنا عليه display:block ,width كبير*/
+ @media screen and (max-width:500px){
+   .body {
+    width: 90%; font-size: 95%;
+ }
+/*--------------------------  main header mobile--------------------------*/  
+ .mainheader nav { 
+  height: 240px;  
+}
+.mainheader ul {                                        
+ width: 100%; padding: 0px;
+ }
+.mainheader a:link , .mainheader a:visited{     /*  القوائم لما تكون عاللاب بشكل افقي اما الجوالاات بشكل راسي*/
+ display: block;
+ }
+ /*--------------------------  main content--------------------------*/
+ .maincontent{
+  width: 100%;
+ }
+  
+  
+ /*--------------------------  main aside--------------------------*/
+ .theSider{
+  width: 90%;
+ }
+
+ }
+/*--------------------------  CSS ipade--------------------------*/
+@media screen and ( max-width:680px) {
+.body {
+    width: 90%; font-size: 95%;
+}
+/*--------------------------  main header ipade--------------------------*/
+ .mainheader nav { 
+  font-size:80% ;  
+}
+}
+
+
+/*--------------------------  Java script,query--------------------------*/
+.message-box{
+  background:#e8f5e9;
+  color:#2e7d32;
+  padding:12px;
+  margin:16px 0;
+  border-radius:8px;
+  font-size:16px;
+  text-align:center;
+  white-space: pre-line; /* عشان \n يظهر سطر جديد */
+}
+/*--------------------------Slide Show query--------------------------*/
+.slider{
+  margin: 20px ;
+  width: 630px;
+  
+}
+.slide{
+    width: 600px; height: 350px;
+    overflow: hidden;
+    float: left;
+    position: relative;
+}
+
+.slide img{
+    width: 100%; height: 100%;
+    display: none;
+    border-radius: 15px;
+}
+.prev , .next{
+   float: left;
+   margin-top:180px ;
+   cursor: pointer;
+}
+
+.slide .show{
+    display: inline-block;
+}
+
+/*--------------------------mfaq query--------------------------*/
+.mfaq{
+    width: 500px;
+}
+
+.mfaq-item__title{
+    cursor: pointer;
+    background-color: #552e08;  
+    padding: 10px;
+    color:white;
+}
+
+.mfaq-item__title:hover{
+    background-color:  #f8dfc9;
+    color:#552e08;
+}
+.mfaq-item__content{
+    background-color:whitesmoke ;
+    border: 1px solid #9c550f;
+    padding: 10px;
+}
+
+.mfaq-item:first-child .mfaq-item__title{
+    border-radius: 10px 10px 0 0;
+   
+}.mfaq-item:last-child .mfaq-item__title{
+    border-radius:  0 0 10px 10px;
+   
+}
